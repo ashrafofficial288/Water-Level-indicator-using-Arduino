@@ -33,8 +33,7 @@ This project is an Arduino-based Water Level Indicator and Overflow Prevention S
 ## Project Demonstration
 
 Watch the demonstration video to see the working principle and functionality of the project.
-
-[Watch Project Demonstration](<Project demonstration video/[Water Overflow Prevention.mp4](https://ashrafofficial288.github.io/Water-Level-indicator-using-Arduino/)>)
+https://ashrafofficial288.github.io/Water-Level-indicator-using-Arduino/
 
 ## Proteus Simulation
 
