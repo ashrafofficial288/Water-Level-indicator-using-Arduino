@@ -39,7 +39,7 @@ Watch the demonstration video to see the working principle and functionality of 
 ## Proteus Simulation
 
 ### Required Software
-- Proteus Design Suite
+- Proteus 8 Professional
 - Arduino IDE
 
 ### Simulation Files
@@ -80,4 +80,4 @@ The project description and technical documentation are available in the `Arduin
 
 Project: Arduino Water Level Indicator & Overflow Prevention System
 
-GitHub: [@ashraofficial288](https://github.com/ashraofficial288)
+GitHub: [@ashrafofficial288](https://github.com/ashrafofficial288)
