@@ -1,38 +1,40 @@
-
-# Arduino Water Level indicator
+# Arduino Water Level Indicator & Overflow Prevention System
 
 ## Project Overview
-This project is an Arduino-based Water level indicator
-system designed to Indicate water level using a water sensor
-and provide an alert through a buzzer and LED.
+
+This project is an Arduino-based Water Level Indicator and Overflow Prevention System. It monitors the water level using a water sensor and provides visual and audible alerts. It also automatically controls a water pump through a relay to prevent water overflow.
 
 ## Components Used
-- Arduino Board
-- Water Sensor
-- LED
+
+- Arduino Uno
+- Water Level Sensor
+- 16×2 LCD Display
+- LEDs (Blue, Green, Yellow, Red)
 - Buzzer
 - Resistors
 - Jumper Wires
 - Breadboard
-- LCD display 16X2
-- Motor
-- Relay
+- DC Motor / Water Pump
+- Relay Module
 
 ## Features
-- Water level indicator and overflow prevention
-- Visual alert using LED
-- Sound alert using buzzer
-- Auto turn off the pump using Relay
+
+- Real-time water level monitoring
+- Visual indication using LEDs
+- Audible alerts using a buzzer
+- LCD display for water level information
+- Automatic pump control using a relay
+- Water overflow prevention
 
 ## Circuit Diagram
-<img width="1305" height="909" alt="Screenshot 2026-12-04 121954" src="https://github.com/user-attachments/assets/113a01f3-4e48-437b-98ff-80d35befb5df" />
 
+<img width="1301" height="909" alt="Water Level Indicator " src="https://github.com/user-attachments/assets/9db1400f-a37e-4019-9ffc-52416321eadd" />
 
 ## Project Demonstration
-A demonstration video of the Arduino Water Overflow Prevention System is available below.
 
-[Watch Project Demonstration] (Videos/Water Overflow Prevention.mp4)
+Watch the demonstration video to see the working principle and functionality of the project.
 
+[Watch Project Demonstration](<Project demonstration video/Water Overflow Prevention.mp4>)
 
 ## Proteus Simulation
 
@@ -41,40 +43,41 @@ A demonstration video of the Arduino Water Overflow Prevention System is availab
 - Arduino IDE
 
 ### Simulation Files
-All required Proteus files are available in the `Proteus Simulation` folder.
 
-### How to Run
+All Proteus simulation files are available in the `Proteus simulation` folder.
+
+### How to Run the Simulation
+
 1. Download or clone this repository.
-2. Open the `Proteus Simulation` folder.
+2. Open the `Proteus simulation` folder.
 3. Open the `.pdsprj` file using Proteus.
-4. Ensure the required component libraries are available.
-5. Load the provided HEX file if required by the project.
-6. Start the simulation.
+4. Make sure the required component libraries are available.
+5. Configure the Arduino component with the provided HEX file if required.
+6. Start the simulation and observe the circuit operation.
 
-## Arduino Code
+## Arduino Source Code
 
-The Arduino source code is available in `Water_Overflow.ino`.
+The main Arduino source code is available here:
 
-To upload the code:
+[`Water_Overflow.ino`](Arduino%20code%20IDE/Water_Overflow.ino)
+
+### How to Upload the Code
+
 1. Open Arduino IDE.
-2. Open `Water_Overflow.ino`.
-3. Connect your Arduino board.
-4. Select the correct board and COM port.
-5. Click Upload.
+2. Open the `Water_Overflow.ino` file.
+3. Connect the Arduino Uno to your computer.
+4. Select **Arduino Uno** under Tools → Board.
+5. Select the correct COM port.
+6. Click the Upload button.
 
+## Project Documentation
 
-## How to run Arduino Uno (Hardware):
-1. Open the .ino file in Arduino IDE.
-2. Connect your Arduino board.
-3. Select the correct board and COM port.
-4. Upload the code.
-
+The project description and technical documentation are available in the `Arduino code IDE` folder.
 
 ## Author
 
-Mohammed Ashraf Uddin
+**Mohammed Ashraf Uddin**
 
-Project: Water-Level-indicator-using-Arduino
+Project: Arduino Water Level Indicator & Overflow Prevention System
 
-GitHub: @ashraofficial288 (https://github.com/ashraofficial288)
-
+GitHub: [@ashraofficial288](https://github.com/ashraofficial288)
